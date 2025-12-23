@@ -1,2 +1,3 @@
 employee Managment Notes
 employee field:id,name,salary
+salary calculation logic added
